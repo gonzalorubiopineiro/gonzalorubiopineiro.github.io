@@ -148,6 +148,30 @@ a:hover{color:var(--dorado);}
   font-style:italic;
   font-size:.85rem;
 }
+.retrato{
+  float:right;
+  width:200px;
+  margin:0 0 1.2rem 1.6rem;
+  border-radius:6px;
+  border:1px solid var(--borde);
+}
+article.ficha.con-tapa{
+  display:flex;
+  gap:1.2rem;
+  align-items:flex-start;
+}
+article.ficha.con-tapa img.tapa{
+  width:120px;
+  height:auto;
+  border-radius:4px;
+  border:1px solid var(--borde);
+  flex-shrink:0;
+}
+article.ficha.con-tapa .texto-ficha{flex:1;}
+@media (max-width:560px){
+  .retrato{float:none;display:block;margin:0 auto 1.2rem auto;}
+  article.ficha.con-tapa{flex-direction:column;align-items:center;text-align:center;}
+}
 .inicio-destacados{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
@@ -222,10 +246,10 @@ footer.sitio a{color:#dbe4f0;}
 
 <h2>Colaboraciones editoriales</h2>
 <ul class="lista-simple">
-  <li>Columnista de «Geopolítica al día» en El Analista</li>
-  <li>Colaborador del Centro de Estudios Estratégicos del Perú (CEEEP)</li>
+  <li>Columnista de «<a href="https://elanalista.com.ar/category/geopolitica/">Geopolítica al día</a>» en El Analista</li>
+  <li>Colaborador del <a href="https://ceeep.mil.pe/colaborador/gonzalo-javier-rubio-pineiro/">Centro de Estudios Estratégicos del Ejército del Perú (CEEEP)</a></li>
   <li>Colaborador de INSUDE (República Dominicana)</li>
-  <li>Autor de opinión en Atalayar</li>
+  <li>Autor de opinión en <a href="https://www.atalayar.com/author/gonzalo-javier-rubio-pineiro/">Atalayar</a></li>
 </ul>
 
 </main>

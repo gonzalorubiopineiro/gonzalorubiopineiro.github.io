@@ -148,6 +148,30 @@ a:hover{color:var(--dorado);}
   font-style:italic;
   font-size:.85rem;
 }
+.retrato{
+  float:right;
+  width:200px;
+  margin:0 0 1.2rem 1.6rem;
+  border-radius:6px;
+  border:1px solid var(--borde);
+}
+article.ficha.con-tapa{
+  display:flex;
+  gap:1.2rem;
+  align-items:flex-start;
+}
+article.ficha.con-tapa img.tapa{
+  width:120px;
+  height:auto;
+  border-radius:4px;
+  border:1px solid var(--borde);
+  flex-shrink:0;
+}
+article.ficha.con-tapa .texto-ficha{flex:1;}
+@media (max-width:560px){
+  .retrato{float:none;display:block;margin:0 auto 1.2rem auto;}
+  article.ficha.con-tapa{flex-direction:column;align-items:center;text-align:center;}
+}
 .inicio-destacados{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
@@ -247,15 +271,20 @@ footer.sitio a{color:#dbe4f0;}
 
 <h2>Línea 1 — Inteligencia rusa</h2>
 
-<article class="ficha">
+<article class="ficha con-tapa">
+  <img src="portada-capacidades-sistema-inteligencia-ruso.jpg" alt="Tapa del libro Capacidades del Sistema de Inteligencia Ruso" class="tapa">
+  <div class="texto-ficha">
   <h3>Capacidades del Sistema de Inteligencia Ruso</h3>
   <p class="meta">Editorial Autores de Argentina, 2021 · 173 pp. · ISBN 978-987-87-1815-6</p>
   <p>Nace de la tesis aprobada de la Maestría en Defensa Nacional, reformulada como libro en un plazo
   de un mes. Escrito en Catamarca, en un escritorio facilitado por un amigo del autor. El propio autor
   lo describe como un texto híbrido entre tesis académica y libro de divulgación estratégica.</p>
+  </div>
 </article>
 
-<article class="ficha">
+<article class="ficha con-tapa">
+  <img src="portada-capabilities-russian-intelligence-system.jpg" alt="Tapa del libro Capabilities of the Russian Intelligence System" class="tapa">
+  <div class="texto-ficha">
   <h3>Capabilities of the Russian Intelligence System</h3>
   <p class="meta">Eliva Press, 2026 · idioma: inglés</p>
   <p>No es una traducción del libro de 2021: reformula el caso de Crimea, que pasa de ser objeto de
@@ -263,22 +292,29 @@ footer.sitio a{color:#dbe4f0;}
   percepción y voluntad como campos de batalla. La publicación en inglés responde a la escasez de
   financiamiento regional para ediciones especializadas en español, un diagnóstico que el autor
   plantea abiertamente y que espera revertir traduciendo en el futuro los títulos en inglés al español.</p>
+  </div>
 </article>
 
 <h2>Línea 2 — Gaming y espacio estratégico</h2>
 
-<article class="ficha">
+<article class="ficha con-tapa">
+  <img src="portada-el-mundo-gamer.jpg" alt="Tapa del libro El mundo gamer" class="tapa">
+  <div class="texto-ficha">
   <h3>El mundo gamer: del juego al reclutamiento</h3>
   <p class="meta">Editorial Dunken, 2024 · 271 pp. · ISBN 978-987-85-3914-0</p>
   <p>Escrito tras el regreso del autor a Buenos Aires. Un registro deliberadamente más accesible y
   menos teórico que el primer libro, apoyado en la experiencia directa del lector sobre el mundo gamer.</p>
+  </div>
 </article>
 
-<article class="ficha">
+<article class="ficha con-tapa">
+  <img src="portada-gaming-world-strategic-space.jpg" alt="Tapa del libro The Gaming World as an Emerging Strategic Space" class="tapa">
+  <div class="texto-ficha">
   <h3>The Gaming World as an Emerging Strategic Space</h3>
   <p class="meta">Eliva Press, 2026 · idioma: inglés</p>
   <p>Analiza el gaming como espacio estratégico emergente, con los conceptos de soberanía cognitiva,
   inteligencia cultural, poder blando y zona gris aplicados a este nuevo terreno.</p>
+  </div>
 </article>
 
 <h2>De una tesis a cuatro libros</h2>
